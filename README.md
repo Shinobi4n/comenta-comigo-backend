@@ -16,3 +16,4 @@ API REST em Spring Boot da plataforma Comenta Comigo, uma plataforma para opinar
 - **PostgreSQL** – Banco de dados relacional.
 - **Apache Maven** – Gerenciamento de dependências e build.
 - **JUnit / Spring Boot Test** – Estrutura de testes automatizados.
+- **JaCoCo** – Análise e relatório de cobertura de testes.
