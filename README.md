@@ -4,7 +4,7 @@ API REST em Spring Boot da plataforma Comenta Comigo, uma plataforma para opinar
 
 ## Integrantes
 - Ruan Araujo dos Santos
-- Williane Darline Fernandes Lima
+- Willyanne Darline Fernandes Lima
 
 ## Tecnologias
 
