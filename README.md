@@ -6,6 +6,14 @@ API REST em Spring Boot da plataforma Comenta Comigo, uma plataforma para opinar
 - Ruan Araujo dos Santos
 - Willyanne Darline Fernandes Lima
 
+## Relacionamentos (cardinalidades)
+- **1-1:** Usuário ↔ Perfil
+- **1-N:** Obra → Comentários e Avaliações; Usuário → Comentários e Avaliações
+- **N-N:** Obra ↔ Gênero (tabela de junção `obra_genero`)
+
+## Documentação da API (Swagger)
+Com a aplicação rodando: http://localhost:8080/swagger-ui/index.html
+
 ## Tecnologias
 
 - **Java 21** – Linguagem de programação.
