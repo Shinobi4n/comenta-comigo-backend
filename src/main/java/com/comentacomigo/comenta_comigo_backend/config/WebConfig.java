@@ -8,7 +8,7 @@ import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 @Configuration
 public class WebConfig implements WebMvcConfigurer {
 
-    @Value("${app.cors.allowed-origins:http://localhost:3000,https://comenta-comigo-backend.onrender.com}")
+    @Value("${app.cors.allowed-origins:http://localhost:3000,https://comenta-comigo.vercel.app}")
     private String[] origensPermitidas;
 
     @Override
