@@ -25,3 +25,7 @@ Com a aplicação rodando: http://localhost:8080/swagger-ui/index.html
 - **Apache Maven** – Gerenciamento de dependências e build.
 - **JUnit / Spring Boot Test** – Estrutura de testes automatizados.
 - **JaCoCo** – Análise e relatório de cobertura de testes.
+
+## Repositórios
+
+- Front-end: https://github.com/Shinobi4n/comenta-comigo-frontend.git
